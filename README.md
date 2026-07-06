@@ -11,6 +11,7 @@ conditions (i.e. whether it can fully rotate or only oscillate).
 
 ---
 
+
 ## What this project does
 
 For each mechanism you enter its link lengths and the crank's initial angle, angular
